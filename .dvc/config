@@ -1,0 +1,6 @@
+[core]
+    remote = origin
+['remote "azure-remote"']
+    url = azure://qaceep/dvcstore
+['remote "origin"']
+    url = azure://qaceep/dvcstore
